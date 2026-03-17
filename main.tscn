@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b72x7s4kowaf0"]
+
+[ext_resource type="Script" uid="uid://cyqaefdc7po3b" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://ithdatcs2m4v" path="res://characters/player.tscn" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bg3auph76j240" path="res://ui/HUD.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://crhcmnnx2hjqq" path="res://world/world.tscn" id="3_lquwl"]
+
+[node name="Main" type="Node" unique_id=1966034950]
+script = ExtResource("1_1bvp3")
+
+[node name="Player" parent="." unique_id=1934771854 instance=ExtResource("1_h2yge")]
+
+[node name="Hud" parent="." unique_id=1465998006 instance=ExtResource("2_1bvp3")]
+
+[node name="World" parent="." unique_id=999244016 instance=ExtResource("3_lquwl")]
+visible = false

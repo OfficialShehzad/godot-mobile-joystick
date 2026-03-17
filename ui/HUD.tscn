@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bg3auph76j240"]
+
+[ext_resource type="Script" uid="uid://bnlk2ycv6tkt7" path="res://ui/hud.gd" id="1_1x8ju"]
+[ext_resource type="PackedScene" uid="uid://ithdatcs2m4v" path="res://characters/player.tscn" id="2_aaqae"]
+
+[node name="Hud" type="CanvasLayer" unique_id=1465998006]
+script = ExtResource("1_1x8ju")
+
+[node name="Player" parent="." unique_id=1934771854 instance=ExtResource("2_aaqae")]
+
+[node name="Left" type="Button" parent="." unique_id=1931413504]
+offset_left = 70.0
+offset_top = 541.0
+offset_right = 170.0
+offset_bottom = 601.0
+text = "Left"
+
+[node name="Right" type="Button" parent="." unique_id=555615873]
+offset_left = 283.0
+offset_top = 540.0
+offset_right = 383.0
+offset_bottom = 600.0
+text = "Right
+"
+
+[node name="Up" type="Button" parent="." unique_id=1117870495]
+offset_left = 180.0
+offset_top = 475.0
+offset_right = 280.0
+offset_bottom = 535.0
+text = "Up"
+
+[node name="Down" type="Button" parent="." unique_id=1138425655]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 179.0
+offset_top = -115.0
+offset_right = 279.0
+offset_bottom = -55.0
+grow_vertical = 0
+text = "Down"
+
+[connection signal="button_down" from="Left" to="." method="_on_left_button_down"]
+[connection signal="pressed" from="Left" to="." method="_on_left_pressed"]
+[connection signal="button_down" from="Right" to="." method="_on_right_button_down"]
+[connection signal="pressed" from="Right" to="." method="_on_right_pressed"]
+[connection signal="button_down" from="Up" to="." method="_on_up_button_down"]
+[connection signal="pressed" from="Up" to="." method="_on_up_pressed"]
+[connection signal="button_down" from="Down" to="." method="_on_down_button_down"]
+[connection signal="pressed" from="Down" to="." method="_on_down_pressed"]
